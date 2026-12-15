@@ -14,7 +14,7 @@ require (
 )
 
 require (
-	github.com/born-ml/born v0.9.15
+	github.com/born-ml/born v0.9.25
 	github.com/rs/zerolog v1.35.1
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.0.10
